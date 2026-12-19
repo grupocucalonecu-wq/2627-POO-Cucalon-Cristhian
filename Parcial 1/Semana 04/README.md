@@ -5,18 +5,20 @@ Aplicación de consola para gestionar productos y clientes de un restaurante. El
 ## Estructura
 
 ```text
-restaurante_app/
-├── main.py
-├── modelos/
-│   ├── cliente.py
-│   └── product.py
-└── servicios/
-    └── restaurante.py
+Semana 04/
+├── README.md
+└── restaurante_app/
+    ├── main.py
+    ├── modelos/
+    │   ├── cliente.py
+    │   └── product.py
+    └── servicios/
+        └── restaurante.py
 ```
 
 ## Ejecución
 
-Desde esta carpeta, ejecuta:
+Desde la carpeta `restaurante_app`, ejecuta:
 
 ```powershell
 python main.py
